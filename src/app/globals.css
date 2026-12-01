@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #04190f;
+  --color-pine: #0b2e1c;
+  --color-cream: #f4eddc;
+  --color-glacier: #a9c4bf;
+  --color-sunrise: #f5a524;
+}
+
+@theme inline {
+  --font-sans: var(--font-manrope);
+  --font-serif: var(--font-instrument);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-forest text-cream font-sans;
+  }
+}
