@@ -1,14 +1,14 @@
 import { journey, totalDays } from "@/content/journey";
-import { TripDeck } from "./TripDeck";
+import { Bento } from "./bento/Bento";
 
 export function Journey() {
   return (
     <section
       id="journey"
       aria-labelledby="journey-title"
-      className="relative bg-(--paper) text-(--ink) [--ink:#0b3b26] [--paper:#fdf8ec]"
+      className="relative bg-(--paper) text-(--ink) [--ink:#0b3b26] [--paper:#f4edda]"
     >
-      <div className="mx-auto max-w-7xl px-5 pt-20 pb-6 sm:px-8 sm:pt-24">
+      <div className="mx-auto max-w-7xl px-5 pt-20 pb-8 sm:px-8 sm:pt-24 sm:pb-10">
         <p className="text-xs tracking-[0.3em] text-(--ink)/60 uppercase">
           The journey so far
         </p>
@@ -25,7 +25,7 @@ export function Journey() {
         </p>
       </div>
 
-      <TripDeck />
+      <Bento />
     </section>
   );
 }
